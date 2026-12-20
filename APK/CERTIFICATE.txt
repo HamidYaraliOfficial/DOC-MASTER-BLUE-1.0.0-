@@ -1,0 +1,19 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Hamid Yarali, OU=DOC MASTER BLUE, O=Hamid Yarali
+Signer #1 certificate SHA-256 digest: 841e1463efbd84912643319c6a327a12fdacf42e823325f56d687dc9b3d8c95f
+Signer #1 certificate SHA-1 digest: 262a21051c93448f2c7bbd467a8f6ad3e8862069
+Signer #1 certificate MD5 digest: 971876bfd7d39359b5dd76df2d5e80d9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 66ef1a87270f6b6d329bec02f3c22b0ec70c4452a2ac6e93a93ed70d1ff49f00
+Signer #1 public key SHA-1 digest: 0a5d422cfca5050830f818513db8bd30defda473
+Signer #1 public key MD5 digest: 0e2ded2525083ffe9011c17ddb6c304a
+
+SHA-256 of APK:
+cb185dced74e062dabd8a2b36b0268cc3d7b1db9218988e5baae3fc1c17060a3  P/dist/docmasterblue-1.0.0-release.apk
