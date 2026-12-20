@@ -1,0 +1,1 @@
+{"name":"doc-master-blue","version":"1.0.0","private":true,"scripts":{"build":"esbuild src/app.js --bundle --minify --format=iife --target=chrome61 --outfile=www/app.js"},"devDependencies":{"esbuild":"0.24.2","es-check":"7.2.1"}}
